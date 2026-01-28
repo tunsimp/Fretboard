@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Guitar Fretboard Notes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Guitar Fretboard Notes</h1>
+        <p class="subtitle">
+          Click any position to see its note name. Standard tuning (E–A–D–G–B–E).
+        </p>
+      </header>
+
+      <main class="main">
+        <section class="controls">
+          <label>
+            Max frets:
+            <select id="fret-count-select">
+              <option value="12">12</option>
+              <option value="15">15</option>
+              <option value="21" selected>21</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="fretboard-container">
+          <div id="fretboard" class="fretboard" aria-label="Guitar fretboard"></div>
+        </section>
+
+        <section class="note-display" aria-live="polite">
+          <div class="note-card">
+            <div class="note-label">Selected note</div>
+            <div id="note-text" class="note-text">Click a position</div>
+            <div id="note-detail" class="note-detail"></div>
+          </div>
+        </section>
+
+        <section class="quiz" aria-live="polite">
+          <div class="quiz-header">
+            <button id="quiz-toggle" class="quiz-button">Start quiz</button>
+            <div class="quiz-status">
+              <span id="quiz-target">Target: —</span>
+              <span id="quiz-timer">Time: 0.0s</span>
+              <span id="quiz-score">Score: 0/0</span>
+            </div>
+          </div>
+          <div id="quiz-feedback" class="quiz-feedback"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
